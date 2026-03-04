@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Junoesquext Suite &amp; Lounge — Raleigh/Durham's Premier Event Venue</title>
+  <meta name="description" content="Junoesquext Suite & Lounge — A curated event venue and creative space in the Raleigh/Durham area for fashion shows, private events, and community gatherings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ========================================
+       RESET & BASE
+       ======================================== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      color: #3A3A3A;
+      background-color: #FEFCF9;
+      line-height: 1.8;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.3s ease;
+    }
+
+    ul { list-style: none; }
+
+    /* ========================================
+       COLOR PALETTE
+       ======================================== */
+    :root {
+      --sage: #8B9D77;
+      --sage-light: #A8B898;
+      --sage-pale: #D5DCCE;
+      --sage-muted: #C2CCBA;
+      --cream: #FAF7F2;
+      --cream-dark: #F0EBE3;
+      --ivory: #FEFCF9;
+      --gold: #C9A96E;
+      --gold-light: #D4BC8A;
+      --forest: #3A4A3B;
+      --forest-deep: #2C3527;
+      --charcoal: #3A3A3A;
+      --charcoal-light: #5A5A5A;
+      --warm-white: #F5F0EB;
+      --blush: #E8DDD3;
+    }
+
+    /* ========================================
+       TYPOGRAPHY
+       ======================================== */
+    .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-sans {
+      font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* ========================================
+       UTILITY
+       ======================================== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .container-narrow {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 120px 0;
+    }
+
+    .text-center { text-align: center; }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 400;
+      color: var(--forest);
+      margin-bottom: 24px;
+      line-height: 1.15;
+    }
+
+    .section-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 300;
+      color: var(--charcoal-light);
+      line-height: 1.8;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: var(--sage);
+      margin: 32px auto;
+    }
+
+    .divider-gold {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 32px auto;
+    }
+
+    /* ========================================
+       BUTTONS
+       ======================================== */
+    .btn {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border: 1px solid;
+      display: inline-block;
+      transition: all 0.4s ease;
+      cursor: pointer;
+      background: none;
+    }
+
+    .btn-primary {
+      color: var(--ivory);
+      background: var(--forest);
+      border-color: var(--forest);
+    }
+
+    .btn-primary:hover {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #fff;
+    }
+
+    .btn-outline {
+      color: var(--forest);
+      border-color: var(--forest);
+    }
+
+    .btn-outline:hover {
+      background: var(--forest);
+      color: var(--ivory);
+    }
+
+    .btn-outline-light {
+      color: #fff;
+      border-color: rgba(255,255,255,0.6);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: #fff;
+    }
+
+    .btn-gold {
+      color: var(--ivory);
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      border-color: var(--gold-light);
+    }
+
+    /* ========================================
+       HEADER / NAVIGATION
+       ======================================== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.4s ease;
+      padding: 0 40px;
+    }
+
+    .header--transparent {
+      background: transparent;
+    }
+
+    .header--solid {
+      background: rgba(254, 252, 249, 0.97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+    }
+
+    .header--solid .nav-link {
+      color: var(--forest) !important;
+    }
+
+    .header--solid .nav-brand {
+      color: var(--forest) !important;
+    }
+
+    .header--solid .hamburger span {
+      background: var(--forest) !important;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: #fff;
+      transition: color 0.4s ease;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-link {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--sage);
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-link:hover {
+      color: var(--sage-light);
+    }
+
+    .nav-cta {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 10px 24px;
+      transition: all 0.3s ease;
+    }
+
+    .header--solid .nav-cta {
+      color: var(--forest) !important;
+      border-color: var(--forest) !important;
+    }
+
+    .nav-cta:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: #fff;
+    }
+
+    .header--solid .nav-cta:hover {
+      background: var(--forest) !important;
+      color: var(--ivory) !important;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 1.5px;
+      background: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: rotate(45deg) translate(4px, 5px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(4px, -5px);
+    }
+
+    /* ========================================
+       HERO
+       ======================================== */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 700px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.45);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #fff;
+      padding: 0 24px;
+      max-width: 900px;
+    }
+
+    .hero-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 28px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 400;
+      color: #fff;
+      line-height: 1.1;
+      margin-bottom: 28px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      font-weight: 300;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.7;
+      max-width: 560px;
+      margin: 0 auto 44px;
+    }
+
+    .hero-divider {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 0 auto 44px;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.6);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .hero-scroll span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.55rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .hero-scroll svg {
+      width: 16px;
+      height: 16px;
+      stroke: rgba(255,255,255,0.5);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ========================================
+       ABOUT / INTRO
+       ======================================== */
+    .about {
+      background: var(--ivory);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 600px;
+      object-fit: cover;
+    }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      right: -20px;
+      bottom: -20px;
+      border: 1px solid var(--sage-muted);
+      z-index: -1;
+    }
+
+    .about-text .section-subtitle {
+      margin: 0 0 36px 0;
+      text-align: left;
+    }
+
+    /* ========================================
+       SERVICES / WHAT WE OFFER
+       ======================================== */
+    .services {
+      background: var(--cream);
+    }
+
+    .services-intro {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+    }
+
+    .service-card {
+      text-align: center;
+      padding: 48px 32px;
+      background: var(--ivory);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 28px;
+      color: var(--sage);
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      margin-bottom: 16px;
+      color: var(--forest);
+    }
+
+    .service-card p {
+      font-size: 1.05rem;
+      color: var(--charcoal-light);
+      line-height: 1.8;
+    }
+
+    .checklist {
+      text-align: left;
+      margin-top: 24px;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 8px 0;
+      font-size: 1rem;
+      color: var(--charcoal-light);
+    }
+
+    .checklist li svg {
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      margin-top: 5px;
+      color: var(--sage);
+    }
+
+    /* ========================================
+       FEATURED EVENT — FALLING INTO LUXE
+       ======================================== */
+    .featured-event {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .featured-event-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.35);
+    }
+
+    .featured-event-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      color: #fff;
+    }
+
+    .featured-event .section-label {
+      color: var(--gold-light);
+    }
+
+    .featured-event .section-title {
+      color: #fff;
+      font-style: italic;
+    }
+
+    .featured-event .section-subtitle {
+      color: rgba(255,255,255,0.85);
+    }
+
+    .event-details {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      margin: 40px 0;
+      flex-wrap: wrap;
+    }
+
+    .event-detail {
+      text-align: center;
+    }
+
+    .event-detail-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+
+    .event-detail-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+
+    /* ========================================
+       SPACES GALLERY
+       ======================================== */
+    .spaces {
+      background: var(--ivory);
+    }
+
+    .spaces-intro {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .spaces-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .space-card {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .space-card:first-child {
+      grid-row: span 2;
+    }
+
+    .space-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .space-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .space-card:first-child img {
+      min-height: 640px;
+    }
+
+    .space-card:not(:first-child) img {
+      height: 304px;
+    }
+
+    .space-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 40px 32px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.65));
+      color: #fff;
+    }
+
+    .space-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-bottom: 6px;
+    }
+
+    .space-caption {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+    }
+
+    /* ========================================
+       THE BEAUTY IS ME — COLORING BOOK
+       ======================================== */
+    .beauty {
+      background: var(--cream);
+    }
+
+    .beauty-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .beauty-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .beauty-images img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .beauty-images img:first-child {
+      grid-column: span 2;
+      height: 300px;
+    }
+
+    .beauty-text .section-subtitle {
+      text-align: left;
+      margin: 0 0 28px 0;
+    }
+
+    .beauty-features {
+      margin: 28px 0 36px;
+    }
+
+    .beauty-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 10px 0;
+      font-size: 1.05rem;
+      color: var(--charcoal-light);
+      line-height: 1.6;
+    }
+
+    .beauty-features li svg {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      margin-top: 4px;
+      color: var(--gold);
+    }
+
+    /* ========================================
+       TESTIMONIALS / LOVE NOTES
+       ======================================== */
+    .testimonials {
+      background: var(--forest-deep);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testimonials::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 200px;
+      height: 200px;
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+
+    .testimonials .section-label {
+      color: var(--gold-light);
+    }
+
+    .testimonials .section-title {
+      color: #fff;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .testimonial-card {
+      padding: 40px 32px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.03);
+      position: relative;
+    }
+
+    .testimonial-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      color: var(--sage-muted);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .testimonial-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-style: italic;
+      font-weight: 300;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .testimonial-author {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage-light);
+    }
+
+    .testimonial-role {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.5);
+      margin-top: 4px;
+    }
+
+    /* ========================================
+       GALLERY TEASER
+       ======================================== */
+    .gallery {
+      background: var(--ivory);
+    }
+
+    .gallery-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item:nth-child(1) {
+      grid-column: span 2;
+    }
+
+    .gallery-item:nth-child(1) img {
+      height: 400px;
+    }
+
+    .gallery-cta {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    /* ========================================
+       JOURNAL / BLOG TEASER
+       ======================================== */
+    .journal {
+      background: var(--cream);
+    }
+
+    .journal-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .journal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .journal-card {
+      background: var(--ivory);
+      overflow: hidden;
+      transition: transform 0.4s ease;
+    }
+
+    .journal-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .journal-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .journal-card-body {
+      padding: 28px 24px;
+    }
+
+    .journal-date {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 12px;
+    }
+
+    .journal-card h3 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+
+    .journal-card p {
+      font-size: 1rem;
+      color: var(--charcoal-light);
+      line-height: 1.7;
+    }
+
+    .journal-read-more {
+      display: inline-block;
+      margin-top: 16px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--sage);
+      border-bottom: 1px solid var(--sage);
+      padding-bottom: 2px;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .journal-read-more:hover {
+      color: var(--forest);
+      border-color: var(--forest);
+    }
+
+    /* ========================================
+       INSTAGRAM FEED
+       ======================================== */
+    .instagram {
+      background: var(--ivory);
+      padding: 80px 0 0;
+    }
+
+    .instagram-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .instagram-handle {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    .instagram-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--forest);
+      margin-top: 12px;
+    }
+
+    .instagram-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 4px;
+    }
+
+    .instagram-item {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 1;
+    }
+
+    .instagram-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .instagram-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .instagram-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(58, 74, 59, 0);
+      transition: background 0.4s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .instagram-item:hover::after {
+      background: rgba(58, 74, 59, 0.3);
+    }
+
+    /* ========================================
+       CONTACT / CTA BANNER
+       ======================================== */
+    .cta-banner {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.3);
+    }
+
+    .cta-banner-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #fff;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .cta-banner .section-label {
+      color: var(--gold-light);
+    }
+
+    .cta-banner .section-title {
+      color: #fff;
+      font-style: italic;
+    }
+
+    .cta-banner .section-subtitle {
+      color: rgba(255,255,255,0.8);
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 44px;
+      flex-wrap: wrap;
+    }
+
+    /* ========================================
+       FOOTER
+       ======================================== */
+    .footer {
+      background: var(--forest-deep);
+      color: rgba(255,255,255,0.7);
+      padding: 80px 0 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 60px;
+      margin-bottom: 60px;
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .footer-tagline {
+      font-size: 1.05rem;
+      font-weight: 300;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      color: rgba(255,255,255,0.6);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 16px;
+    }
+
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      border-color: var(--sage);
+      background: rgba(139, 157, 119, 0.15);
+    }
+
+    .footer-social svg {
+      width: 14px;
+      height: 14px;
+      fill: rgba(255,255,255,0.7);
+    }
+
+    .footer-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sage-light);
+      margin-bottom: 24px;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.6);
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+
+    .footer-contact-item svg {
+      flex-shrink: 0;
+      width: 14px;
+      height: 14px;
+      margin-top: 5px;
+      stroke: var(--sage-light);
+      fill: none;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-bottom-links a {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.4);
+      transition: color 0.3s ease;
+    }
+
+    .footer-bottom-links a:hover {
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* ========================================
+       MOBILE NAV OVERLAY
+       ======================================== */
+    .mobile-nav {
+      position: fixed;
+      inset: 0;
+      background: var(--forest-deep);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .mobile-nav.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .mobile-nav a {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: rgba(255,255,255,0.85);
+      transition: color 0.3s ease;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--sage-light);
+    }
+
+    .mobile-nav-close {
+      position: absolute;
+      top: 28px;
+      right: 32px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .mobile-nav-close svg {
+      width: 28px;
+      height: 28px;
+      stroke: rgba(255,255,255,0.7);
+    }
+
+    /* ========================================
+       SCROLL ANIMATIONS
+       ======================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* ========================================
+       RESPONSIVE
+       ======================================== */
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .header { padding: 0 24px; }
+
+      .about-grid,
+      .beauty-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .spaces-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .space-card:first-child {
+        grid-row: span 1;
+      }
+
+      .space-card:first-child img,
+      .space-card:not(:first-child) img {
+        height: 360px;
+        min-height: auto;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-item:nth-child(1) {
+        grid-column: span 2;
+      }
+
+      .journal-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .instagram-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .section-padding {
+        padding: 80px 0;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .services-grid,
+      .testimonials-grid,
+      .journal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-item:nth-child(1) {
+        grid-column: span 1;
+      }
+
+      .gallery-item:nth-child(1) img {
+        height: 300px;
+      }
+
+      .event-details {
+        gap: 24px;
+      }
+
+      .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .beauty-images {
+        grid-template-columns: 1fr;
+      }
+
+      .beauty-images img:first-child {
+        grid-column: span 1;
+      }
+
+      .section-padding {
+        padding: 64px 0;
+      }
+
+      .about-image img {
+        height: 400px;
+      }
+
+      .about-image::after {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      html { font-size: 15px; }
+
+      .hero { min-height: 600px; }
+
+      .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .space-card:first-child img,
+      .space-card:not(:first-child) img {
+        height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER / NAVIGATION
+       ============================================ -->
+  <header class="header header--transparent" id="header">
+    <nav class="nav">
+      <a href="#" class="nav-brand">Junoesquext</a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#falling-into-luxe" class="nav-link">Falling Into Luxe</a>
+        <a href="#spaces" class="nav-link">Gallery</a>
+        <a href="#beauty-is-me" class="nav-link">The Beauty Is Me</a>
+        <a href="#journal" class="nav-link">Journal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Book Online</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+        <line x1="4" y1="4" x2="20" y2="20"></line>
+        <line x1="20" y1="4" x2="4" y2="20"></line>
+      </svg>
+    </button>
+    <a href="#about" onclick="closeMobileNav()">About</a>
+    <a href="#services" onclick="closeMobileNav()">Services</a>
+    <a href="#falling-into-luxe" onclick="closeMobileNav()">Falling Into Luxe</a>
+    <a href="#spaces" onclick="closeMobileNav()">Gallery</a>
+    <a href="#beauty-is-me" onclick="closeMobileNav()">The Beauty Is Me</a>
+    <a href="#journal" onclick="closeMobileNav()">Journal</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    <a href="#contact" onclick="closeMobileNav()">Book Online</a>
+  </div>
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-label">Raleigh / Durham, North Carolina</p>
+      <h1 class="hero-title">Where Vision Meets <em>Venue</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-subtitle">A curated suite and lounge for fashion shows, private events, and community gatherings — designed for those who celebrate with intention.</p>
+      <a href="#contact" class="btn btn-outline-light">Explore the Space</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Discover</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT / INTRO
+       ============================================ -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80" alt="Junoesquext Suite & Lounge interior">
+        </div>
+        <div class="about-text reveal reveal-delay-1">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">A Space Crafted for <em>Creative Community</em></h2>
+          <p class="section-subtitle">Junoesquext Suite &amp; Lounge is more than a venue — it is a platform where fashion, art, and community converge. Nestled in the heart of the Raleigh-Durham area, our space was designed to elevate every gathering, from intimate celebrations to runway spectacles.</p>
+          <p class="section-subtitle" style="margin-top: 20px;">We believe every event deserves a setting as intentional as the vision behind it. From curated aesthetics to seamless hospitality, we partner with you to bring your celebration to life.</p>
+          <div class="divider" style="margin: 32px 0;"></div>
+          <a href="#services" class="btn btn-outline">What We Offer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES / WHAT WE OFFER
+       ============================================ -->
+  <section class="services section-padding" id="services">
+    <div class="container">
+      <div class="services-intro reveal">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Curated Experiences,<br>Elevated Spaces</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Every detail considered. Every moment designed.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Venue Rental -->
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="18" width="36" height="24" rx="1"/>
+              <path d="M6 18L24 6l18 12"/>
+              <line x1="18" y1="42" x2="18" y2="30"/>
+              <line x1="30" y1="42" x2="30" y2="30"/>
+              <line x1="18" y1="30" x2="30" y2="30"/>
+            </svg>
+          </div>
+          <h3>Venue Rental</h3>
+          <p>Our versatile suite and lounge adapts to your vision — from intimate soirées to full-scale productions.</p>
+          <ul class="checklist">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Private event hosting
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Flexible floor plans
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Curated ambiance &amp; lighting
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              On-site event coordination
+            </li>
+          </ul>
+        </div>
+        <!-- Fashion Shows -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L16 16h-8l8 28h16l8-28h-8z"/>
+              <circle cx="24" cy="22" r="4"/>
+            </svg>
+          </div>
+          <h3>Fashion Shows</h3>
+          <p>Purpose-built for the runway. Our space is the stage where emerging designers and creatives come to shine.</p>
+          <ul class="checklist">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Runway-ready layout
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Backstage prep areas
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Professional lighting rigs
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Designer collaborations
+            </li>
+          </ul>
+        </div>
+        <!-- Community Events -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="16" cy="16" r="6"/>
+              <circle cx="32" cy="16" r="6"/>
+              <path d="M4 40c0-8 5.4-14 12-14 2 0 3.8.5 5.4 1.3"/>
+              <path d="M26.6 27.3c1.6-.8 3.4-1.3 5.4-1.3 6.6 0 12 6 12 14"/>
+              <circle cx="24" cy="20" r="6"/>
+              <path d="M12 44c0-8 5.4-14 12-14s12 6 12 14"/>
+            </svg>
+          </div>
+          <h3>Community Gatherings</h3>
+          <p>A home for culture-makers. We host gatherings that uplift, connect, and celebrate the creative spirit of the Triangle.</p>
+          <ul class="checklist">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Networking mixers
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Creative workshops
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Pop-up showcases
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Brand launch events
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FEATURED EVENT — FALLING INTO LUXE
+       ============================================ -->
+  <section class="featured-event section-padding" id="falling-into-luxe">
+    <div class="featured-event-bg"></div>
+    <div class="featured-event-content reveal">
+      <span class="section-label">Signature Event</span>
+      <h2 class="section-title">Falling Into Luxe</h2>
+      <div class="divider-gold"></div>
+      <p class="section-subtitle">Our signature fashion showcase spotlighting emerging designers, models, and creatives. A community-driven runway experience — jewel-toned, elevated, unforgettable.</p>
+      <div class="event-details">
+        <div class="event-detail">
+          <p class="event-detail-label">Date</p>
+          <p class="event-detail-value">April 18, 2026</p>
+        </div>
+        <div class="event-detail">
+          <p class="event-detail-label">Venue</p>
+          <p class="event-detail-value">Fresh Collective</p>
+        </div>
+        <div class="event-detail">
+          <p class="event-detail-label">Location</p>
+          <p class="event-detail-value">Raleigh, NC</p>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn-outline-light">Reserve Your Seat</a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SPACES GALLERY
+       ============================================ -->
+  <section class="spaces section-padding" id="spaces">
+    <div class="container">
+      <div class="spaces-intro reveal">
+        <span class="section-label">The Space</span>
+        <h2 class="section-title">Designed for Every <em>Occasion</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">From runway to reception, our venue transforms to match your moment.</p>
+      </div>
+      <div class="spaces-grid">
+        <div class="space-card reveal">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900&q=80" alt="The Main Suite">
+          <div class="space-overlay">
+            <h3 class="space-name">The Suite</h3>
+            <p class="space-caption">Fashion Shows &bull; Showcases &bull; Galas</p>
+          </div>
+        </div>
+        <div class="space-card reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1574391884720-bbc3740c59d1?w=800&q=80" alt="The Lounge">
+          <div class="space-overlay">
+            <h3 class="space-name">The Lounge</h3>
+            <p class="space-caption">Intimate Gatherings &bull; Mixers</p>
+          </div>
+        </div>
+        <div class="space-card reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80" alt="The Stage">
+          <div class="space-overlay">
+            <h3 class="space-name">The Stage</h3>
+            <p class="space-caption">Runway &bull; Performances &bull; Presentations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       THE BEAUTY IS ME — COLORING BOOK
+       ============================================ -->
+  <section class="beauty section-padding" id="beauty-is-me">
+    <div class="container">
+      <div class="beauty-grid">
+        <div class="beauty-text reveal">
+          <span class="section-label">Signature Product</span>
+          <h2 class="section-title">The Beauty Is Me</h2>
+          <div class="divider" style="margin: 24px 0;"></div>
+          <p class="section-subtitle"><em>Confidence you can color.</em> Our personalized coloring book line transforms your photos and personal messages into a one-of-a-kind keepsake — a celebration of self, designed just for you.</p>
+          <ul class="beauty-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Custom books featuring your own photos &amp; messages
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              7–14 business day production
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Rush orders available
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Bulk orders for events, parties &amp; corporate gifts
+            </li>
+          </ul>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="#" class="btn btn-primary">Shop Now</a>
+            <a href="mailto:Linisha@junoesquext.com" class="btn btn-outline">Bulk Orders</a>
+          </div>
+        </div>
+        <div class="beauty-images reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&q=80" alt="Coloring book artwork">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=400&q=80" alt="Creative portraits">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80" alt="Beauty and confidence">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS / LOVE NOTES
+       ============================================ -->
+  <section class="testimonials section-padding" id="testimonials">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Kind Words</span>
+        <h2 class="section-title">Notes from Our <em>Community</em></h2>
+        <div class="divider-gold"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">Junoesquext gave our showcase the elevated, intentional setting it deserved. The space, the energy, the attention to detail — everything was seamless.</p>
+          <p class="testimonial-author">Alicia R.</p>
+          <p class="testimonial-role">Fashion Designer, Raleigh</p>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">From the moment we walked in, we knew this was the venue. The lounge has this warmth and sophistication you just can't find anywhere else in the Triangle.</p>
+          <p class="testimonial-author">Marcus &amp; Tiana</p>
+          <p class="testimonial-role">Private Event, Durham</p>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-quote">&ldquo;</div>
+          <p class="testimonial-text">The Beauty Is Me coloring book was the most thoughtful gift I've ever given. My daughter's face when she saw herself on every page — priceless.</p>
+          <p class="testimonial-author">Danielle W.</p>
+          <p class="testimonial-role">Custom Coloring Book Client</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       GALLERY TEASER
+       ============================================ -->
+  <section class="gallery section-padding" id="gallery">
+    <div class="container">
+      <div class="gallery-intro reveal">
+        <span class="section-label">Past Events</span>
+        <h2 class="section-title">Moments We've <em>Curated</em></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=900&q=80" alt="Fashion showcase event">
+        </div>
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Model on runway">
+        </div>
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80" alt="Event styling">
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1529543544277-1445ef4e4628?w=600&q=80" alt="Lounge atmosphere">
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&q=80" alt="Event gathering">
+        </div>
+        <div class="gallery-item reveal reveal-delay-3">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Community event">
+        </div>
+      </div>
+      <div class="gallery-cta reveal">
+        <a href="#" class="btn btn-outline">View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       JOURNAL / BLOG TEASER
+       ============================================ -->
+  <section class="journal section-padding" id="journal">
+    <div class="container">
+      <div class="journal-intro reveal">
+        <span class="section-label">The Journal</span>
+        <h2 class="section-title">Stories &amp; <em>Happenings</em></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="journal-grid">
+        <div class="journal-card reveal">
+          <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80" alt="Falling Into Luxe preview">
+          <div class="journal-card-body">
+            <p class="journal-date">March 2026</p>
+            <h3>Falling Into Luxe: What to Expect This April</h3>
+            <p>A behind-the-scenes look at our signature showcase returning to Fresh Collective with a jewel-toned vision for 2026.</p>
+            <a href="#" class="journal-read-more">Read More</a>
+          </div>
+        </div>
+        <div class="journal-card reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80" alt="Emerging designers spotlight">
+          <div class="journal-card-body">
+            <p class="journal-date">February 2026</p>
+            <h3>Spotlight: Five Emerging Designers to Watch</h3>
+            <p>Meet the rising creatives who are redefining fashion and culture in the Triangle and beyond.</p>
+            <a href="#" class="journal-read-more">Read More</a>
+          </div>
+        </div>
+        <div class="journal-card reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1607827448387-a67db1383b59?w=600&q=80" alt="The Beauty Is Me feature">
+          <div class="journal-card-body">
+            <p class="journal-date">January 2026</p>
+            <h3>The Story Behind The Beauty Is Me</h3>
+            <p>How a personalized coloring book became a movement of self-celebration and confidence.</p>
+            <a href="#" class="journal-read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       INSTAGRAM FEED
+       ============================================ -->
+  <section class="instagram" id="instagram">
+    <div class="instagram-header">
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-handle">@junoesquext</a>
+      <h2 class="instagram-title">Follow Along</h2>
+    </div>
+    <div class="instagram-grid">
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+      <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" class="instagram-item">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&q=80&fit=crop" alt="Instagram post">
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT / CTA BANNER
+       ============================================ -->
+  <section class="cta-banner section-padding" id="contact">
+    <div class="cta-banner-bg"></div>
+    <div class="cta-banner-content reveal">
+      <span class="section-label">Let's Create Together</span>
+      <h2 class="section-title">Your Vision, Our <em>Venue</em></h2>
+      <div class="divider-gold"></div>
+      <p class="section-subtitle">Whether you're planning a runway show, an intimate gathering, or a celebration that defies convention — we'd love to hear your story.</p>
+      <div class="cta-buttons">
+        <a href="tel:9196966792" class="btn btn-outline-light">Call 919-696-6792</a>
+        <a href="mailto:myreall@junoesquext.com" class="btn btn-gold">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div>
+          <h3 class="footer-brand">Junoesquext</h3>
+          <p class="footer-tagline">Suite &amp; Lounge — A curated event venue and creative space in the Raleigh-Durham area, celebrating fashion, community, and the art of gathering.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="mailto:myreall@junoesquext.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+            <a href="tel:9196966792" aria-label="Phone">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Explore -->
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#falling-into-luxe">Falling Into Luxe</a></li>
+            <li><a href="#services">Events &amp; Services</a></li>
+            <li><a href="#spaces">Gallery</a></li>
+            <li><a href="#beauty-is-me">The Beauty Is Me</a></li>
+          </ul>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Book Online</a></li>
+            <li><a href="#">Support Junoesquext</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:9196966792">919-696-6792</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:myreall@junoesquext.com">myreall@junoesquext.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:Linisha@junoesquext.com">Linisha@junoesquext.com</a>
+          </div>
+          <div class="footer-contact-item" style="margin-top: 4px;">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Raleigh / Durham, NC</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Junoesquext Suite &amp; Lounge. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="https://www.instagram.com/junoesquext" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       SCRIPTS
+       ============================================ -->
+  <script>
+    // Header scroll effect
+    const header = document.getElementById('header');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.scrollY;
+      if (currentScroll > 80) {
+        header.classList.remove('header--transparent');
+        header.classList.add('header--solid');
+      } else {
+        header.classList.remove('header--solid');
+        header.classList.add('header--transparent');
+      }
+      lastScroll = currentScroll;
+    });
+
+    // Mobile nav
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    const mobileNavClose = document.getElementById('mobileNavClose');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      mobileNav.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+
+    mobileNavClose.addEventListener('click', closeMobileNav);
+
+    function closeMobileNav() {
+      mobileNav.classList.remove('active');
+      hamburger.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Scroll reveal animations
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.15,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

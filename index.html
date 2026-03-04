@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Junoesquext Suite &amp; Lounge — 4 Redesign Concepts</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b0e14; }
+
+    .switcher {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: rgba(11, 14, 20, 0.95);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .switcher-brand {
+      color: #f5f4ef;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .switcher-brand span {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245,244,239,0.6);
+      margin-top: 2px;
+    }
+
+    .switcher-buttons {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .switcher-btn {
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.04);
+      color: rgba(245,244,239,0.85);
+      padding: 0.55rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .switcher-btn:hover { background: rgba(255,255,255,0.08); transform: translateY(-1px); }
+    .switcher-btn.active {
+      background: #f5d8b2;
+      color: #14161b;
+      border-color: #f5d8b2;
+      box-shadow: 0 8px 20px rgba(245,216,178,0.25);
+    }
+
+    .concept-frame {
+      display: none;
+      width: 100%;
+      min-height: 100vh;
+      padding-top: 56px;
+    }
+    .concept-frame.active { display: block; }
+
+    .concept-frame iframe {
+      width: 100%;
+      height: calc(100vh - 56px);
+      border: none;
+    }
+
+    @media (max-width: 768px) {
+      .switcher {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.6rem 1rem;
+      }
+      .switcher-buttons { justify-content: center; }
+      .concept-frame { padding-top: 100px; }
+      .concept-frame iframe { height: calc(100vh - 100px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="switcher">
+    <div class="switcher-brand">
+      Junoesquext Suite &amp; Lounge
+      <span>4 Independent Redesign Concepts</span>
+    </div>
+    <div class="switcher-buttons">
+      <button class="switcher-btn active" data-src="v1-chatham/index.html" onclick="switchConcept(this)">V1 · Chatham Station</button>
+      <button class="switcher-btn" data-src="v2-meadows/index.html" onclick="switchConcept(this)">V2 · The Meadows</button>
+      <button class="switcher-btn" data-src="v3-seventeen/index.html" onclick="switchConcept(this)">V3 · Seventeen Hundred</button>
+      <button class="switcher-btn" data-src="v4-anna/index.html" onclick="switchConcept(this)">V4 · Anna Rowell</button>
+    </div>
+  </div>
+
+  <div class="concept-frame active" id="frame-container">
+    <iframe id="concept-iframe" src="v1-chatham/index.html"></iframe>
+  </div>
+
+  <script>
+    function switchConcept(btn) {
+      document.querySelectorAll('.switcher-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('concept-iframe').src = btn.dataset.src;
+    }
+  </script>
+</body>
+</html>
